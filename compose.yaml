@@ -1,0 +1,18 @@
+services:
+  cache-server-1:
+    build: .
+    container_name: cache-server-1
+    network_mode: host
+    command: ["9527", "3"]
+
+  cache-server-2:
+    build: .
+    container_name: cache-server-2
+    network_mode: host
+    command: ["9528", "3"]
+
+  cache-server-3:
+    build: .
+    container_name: cache-server-3
+    network_mode: host
+    command: ["9529", "3"]
